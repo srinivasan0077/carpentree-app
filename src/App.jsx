@@ -62,7 +62,7 @@ export default function CarpentreeHomePage() {
         <div className="max-w-xl mx-auto text-center">
           <h3 className="text-3xl font-bold text-gray-800 mb-6">Book Your Service</h3>
           <p className="text-gray-600 mb-4">
-            WhatsApp or call us at <span className="font-semibold">+91-98765-43210</span>
+            WhatsApp or call us at <span className="font-semibold">+91-93454-28479</span>
           </p>
           <a
             href="https://wa.me/919876543210"
