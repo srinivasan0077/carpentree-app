@@ -65,7 +65,7 @@ export default function CarpentreeHomePage() {
             WhatsApp or call us at <span className="font-semibold">+91-93454-28479</span>
           </p>
           <a
-            href="https://wa.me/919876543210"
+            href="https://wa.me/919345428479"
             className="inline-block bg-green-700 text-white font-semibold px-6 py-3 rounded-full shadow-md hover:bg-green-800"
           >
             Message on WhatsApp
